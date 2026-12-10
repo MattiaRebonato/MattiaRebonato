@@ -14,7 +14,7 @@
 ### 🚀 About Me
 
 - 🎓 **Master's student in Engineering** at **University of Verona (UNIVR)**, building on a Bachelor's degree in Computer Science.
-- 🍕 **Hard-working mindset:** alongside my studies, I've worked as a **waiter** and a **pizza chef**—fast-paced environments that taught me how to prioritize under pressure, coordinate with a team, and get things done.
+- 🍕 **Hard-working mindset:** alongside my studies, I've worked as a **waiter** and a **pizza chef**—fast-paced environments.
 - 💼 **Curricular Internship** at **AddValue** during my university path.
 - 🌱 Looking for my **first junior software development role** where I can bring grit, curiosity, and teamwork.
 
